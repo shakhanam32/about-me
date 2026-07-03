@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Soft indigo and teal geometric background with a light connected-node pattern">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="35%" r="85%">
+      <stop offset="0%" stop-color="#f7f8ff" />
+      <stop offset="55%" stop-color="#eef1fb" />
+      <stop offset="100%" stop-color="#e3e8f7" />
+    </radialGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4f46e5" />
+      <stop offset="100%" stop-color="#0d9488" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#bg)" />
+
+  <!-- Large soft rings -->
+  <g fill="none" stroke="url(#ring)" opacity="0.18">
+    <circle cx="230" cy="200" r="150" stroke-width="2.5" />
+    <circle cx="1380" cy="720" r="200" stroke-width="2.5" />
+    <circle cx="1450" cy="180" r="90" stroke-width="2" />
+    <circle cx="180" cy="740" r="110" stroke-width="2" />
+  </g>
+
+  <!-- Connected-node network, evoking data / information -->
+  <g stroke="#4f46e5" stroke-width="1.6" opacity="0.28">
+    <line x1="430" y1="240" x2="600" y2="340" />
+    <line x1="600" y1="340" x2="540" y2="520" />
+    <line x1="600" y1="340" x2="800" y2="300" />
+    <line x1="800" y1="300" x2="960" y2="420" />
+    <line x1="960" y1="420" x2="1120" y2="360" />
+    <line x1="960" y1="420" x2="1000" y2="600" />
+    <line x1="540" y1="520" x2="720" y2="640" />
+    <line x1="720" y1="640" x2="1000" y2="600" />
+    <line x1="1120" y1="360" x2="1240" y2="500" />
+  </g>
+  <g fill="#0d9488" opacity="0.55">
+    <circle cx="430" cy="240" r="6" />
+    <circle cx="600" cy="340" r="7" />
+    <circle cx="800" cy="300" r="6" />
+    <circle cx="960" cy="420" r="8" />
+    <circle cx="1120" cy="360" r="6" />
+    <circle cx="540" cy="520" r="6" />
+    <circle cx="720" cy="640" r="7" />
+    <circle cx="1000" cy="600" r="6" />
+    <circle cx="1240" cy="500" r="6" />
+  </g>
+
+  <!-- Faint scattered dots for depth -->
+  <g fill="#4f46e5" opacity="0.14">
+    <circle cx="300" cy="500" r="4" />
+    <circle cx="1300" cy="300" r="4" />
+    <circle cx="1180" cy="700" r="4" />
+    <circle cx="380" cy="640" r="3" />
+    <circle cx="860" cy="760" r="4" />
+    <circle cx="1420" cy="560" r="3" />
+  </g>
+</svg>

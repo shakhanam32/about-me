@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects - Shakhana Muhilan</title>
+  <meta name="description" content="A portfolio of software and web projects built by Shakhana Muhilan." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="index.html">Shakhana&nbsp;Muhilan</a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-controls="nav-links" aria-expanded="false">☰</button>
+      <nav class="nav-links" id="nav-links" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="resume.html">Resume</a>
+        <a href="projects.html" aria-current="page">Projects</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <h1>Projects &amp; Portfolio</h1>
+        <p>A selection of the software and web projects I've designed and built.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="prose center" style="margin-bottom:2rem;">
+          <p class="lead-text">
+            I learn best by building. Each of the projects below started as a
+            problem or an assignment and became a chance to practice real
+            skills, from designing a solution to writing and testing code and
+            often collaborating with a team. Together they show how I approach a
+            challenge from the first idea to a finished, working result.
+          </p>
+        </div>
+
+        <figure class="photo" style="max-width:720px; margin-inline:auto;">
+          <img src="assets/images/project.jpg" alt="Screenshot of the DSA ClubBoard admin dashboard" width="1200" height="579" />
+          <figcaption>The ClubBoard admin dashboard I built for the Desi Student Association.</figcaption>
+        </figure>
+
+        <ul class="features" style="margin-top:3rem;">
+          <li class="feature">
+            <h3>DSA Board Review Tool</h3>
+            <p>A standalone web app that lets multiple reviewers score student
+              applicants anonymously, replacing an ad-hoc Google Form workflow
+              with a structured, bias-minimized evaluation system.</p>
+            <span class="tag">JavaScript · HTML · CSS</span>
+          </li>
+          <li class="feature">
+            <h3>DSA Organization Dashboard</h3>
+            <p>A self-hosted org-management platform for club leadership, with
+              data models, CSV import workflows, and a structured Notion
+              workspace for officer onboarding.</p>
+            <span class="tag">Next.js · TypeScript · Vercel</span>
+          </li>
+          <li class="feature">
+            <h3>Tetris</h3>
+            <p>A classic falling-blocks game built as a team project, applying
+              object-oriented design, game logic, and shared version control
+              with teammates.</p>
+            <span class="tag">Java · Team project</span>
+          </li>
+          <li class="feature">
+            <h3>Image Steganography</h3>
+            <p>A tool that hides and reveals secret messages inside image
+              pixels, exploring how data can be encoded and decoded within
+              digital media.</p>
+            <span class="tag">Java</span>
+          </li>
+          <li class="feature">
+            <h3>Elevens Card Game</h3>
+            <p>An interactive card game with a graphical interface,
+              implementing the rules, board state, and win conditions of the
+              Elevens solitaire game.</p>
+            <span class="tag">Java · GUI</span>
+          </li>
+          <li class="feature">
+            <h3>Programming Practice</h3>
+            <p>A set of focused exercises on methods, control structures,
+              arrays, and lists that strengthen core problem-solving and
+              algorithm skills.</p>
+            <span class="tag">Java · Fundamentals</span>
+          </li>
+          <li class="feature">
+            <h3>Static Websites</h3>
+            <p>Hand-coded, responsive websites built with HTML, CSS, and
+              JavaScript, including this very site you're reading now.</p>
+            <span class="tag">HTML · CSS · JS</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Webmaster: <span class="webmaster">Shakhana Muhilan</span> &middot; &copy; <span id="year"></span> &middot; Created for BBUS 330, University of Washington</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
